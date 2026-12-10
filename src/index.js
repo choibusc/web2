@@ -40,7 +40,7 @@ import WelcomeDialog from "./13/ex2/WelcomeDialog";
 //import ProfileCard from "./13/ex4/ProfileCard";
 //import AirbnbCard from "./13/ex5/AirbnbCard";
 //import DarkOrLight from "./14/DarkOrLight";
-import App from "./15/App";
+import App from "./F1-homepage/App";
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
